@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayaan Shaikh — Web Developer</title>
+<meta name="description" content="Portfolio of Ayaan Shaikh, BCA student and aspiring web developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="noise-overlay" aria-hidden="true"></div>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__brand">
+    <span class="nav__bracket">&lt;</span>Ayaan<span class="nav__bracket">/&gt;</span>
+  </a>
+  <nav class="nav__links">
+    <a href="#about">about</a>
+    <a href="#skills">skills</a>
+    <a href="#projects">projects</a>
+    <a href="#education">education</a>
+    <a href="#contact">contact</a>
+  </nav>
+  <a href="Ayaan_Shaikh_Resume.pdf" class="nav__cta" download>Resume ↓</a>
+  <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="hero__bg" aria-hidden="true">
+    <div class="hero__grid"></div>
+    <div class="hero__glow"></div>
+  </div>
+
+  <div class="hero__inner">
+    <div class="hero__text">
+      <p class="eyebrow mono">$ whoami</p>
+      <h1 class="hero__title">
+        Ayaan Shaikh
+      </h1>
+      <p class="hero__role mono">
+        <span id="typed"></span><span class="cursor">_</span>
+      </p>
+      <p class="hero__desc">
+        BCA student in Gujarat, India, building things on the web one line at a time 
+        from chatbots to e‑commerce storefronts and still chasing the next bug to fix.
+      </p>
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">View projects</a>
+        <a href="#contact" class="btn btn--ghost">Get in touch</a>
+      </div>
+      <div class="hero__meta">
+        <span>📍 Kapadvanj, Gujarat, India</span>
+        <span>🎓 BCA, 2024 – 2027</span>
+      </div>
+    </div>
+
+    <div class="hero__art">
+      <div class="avatar-frame">
+        <img src="Picsart_26-06-25_13-48-37-410.png" alt="avatar of Ayaan Shaikh" class="avatar-img" />
+        <div class="avatar-frame__ring"></div>
+        <span class="chip chip--1 mono">&lt;html&gt;</span>
+        <span class="chip chip--2 mono">console.log()</span>
+        <span class="chip chip--3 mono">server</span>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span></span>
+  </a>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="section-head">
+    <p class="eyebrow mono">01 · about</p>
+    <h2>Still early in the build,<br>already shipping things.</h2>
+  </div>
+  <div class="about__grid">
+    <p class="about__lead">
+      I'm a Bachelor of Computer Application student at Vinayaka College of IT &amp; Management,
+      affiliated with Sardar Patel University. I got into computers the practical way —
+      fixing phones and tinkering with layouts before I ever wrote a line of formal code —
+      and that hands‑on habit is still how I learn fastest.
+    </p>
+    <div class="about__facts">
+      <div class="fact-card">
+        <span class="fact-card__icon">🧩</span>
+        <h3>Problem solver</h3>
+        <p>I'd rather take something apart and rebuild it than read about how it works.</p>
+      </div>
+      <div class="fact-card">
+        <span class="fact-card__icon">🌐</span>
+        <h3>Web &amp; beyond</h3>
+        <p>HTML/CSS/JS for the front end, C/C++ and Java for the logic underneath.</p>
+      </div>
+      <div class="fact-card">
+        <span class="fact-card__icon">🗣️</span>
+        <h3>Multilingual</h3>
+        <p>English, Gujarati, Hindi and Urdu — comfortable working across teams.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section class="skills" id="skills">
+  <div class="section-head">
+    <p class="eyebrow mono">02 · skills</p>
+    <h2>What's installed.</h2>
+  </div>
+
+  <div class="terminal" id="terminal">
+    <div class="terminal__bar">
+      <span class="dot dot--red"></span>
+      <span class="dot dot--yellow"></span>
+      <span class="dot dot--green"></span>
+      <span class="terminal__title mono">ayaan@portfolio — skills.sh</span>
+    </div>
+    <div class="terminal__body mono" id="terminalBody">
+      <!-- filled by JS -->
+    </div>
+  </div>
+
+  <div class="skills__extra">
+    <div class="skill-tag-group">
+      <h3>Also handy with</h3>
+      <ul class="tag-list">
+        <li>Graphic Design</li>
+        <li>Mobile Repair</li>
+        <li>MS Office</li>
+        <li>Web Development</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section class="projects" id="projects">
+  <div class="section-head">
+    <p class="eyebrow mono">03 · projects</p>
+    <h2>Things I've built &amp; broken<br>(then fixed).</h2>
+  </div>
+
+  <div class="projects__grid">
+
+    <article class="project-card">
+      <div class="project-card__top">
+        <span class="project-card__tag mono">e-commerce</span>
+        <span class="project-card__org">Within only one Week. </span>
+      </div>
+      <h3>Gadget Guru</h3>
+      <p>
+        An e‑commerce storefront concept built as volunteer work for Gadget-Guru.in
+        focused on clean product browsing and a straightforward checkout path.
+      </p>
+      <ul class="project-card__stack">
+        <li>HTML</li><li>CSS</li><li>JavaScript</li>
+      </ul>
+    </article>
+
+    <article class="project-card">
+      <div class="project-card__top">
+        <span class="project-card__tag mono">AI / chatbot</span>
+        <span class="project-card__org">Accomplished in just three weeks.</span>
+      </div>
+      <h3>Omni AI</h3>
+      <p>
+        A chat‑bot with basic voice command support, exploring how a small assistant
+        can understand simple spoken requests and respond conversationally.
+      </p>
+      <ul class="project-card__stack">
+        <li>JavaScript</li><li>Voice I/O</li><li>Logic</li>
+      </ul>
+    </article>
+
+    <article class="project-card project-card--ghost">
+      <div class="project-card__top">
+        <span class="project-card__tag mono">next up</span>
+      </div>
+      <h3>A Real-World Problem-Solving Project</h3>
+      <p>
+        Currently looking for an internship or junior role to turn coursework
+        into real, shipped work. This card is reserved for it.
+      </p>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section class="education" id="education">
+  <div class="section-head">
+    <p class="eyebrow mono">04 · education</p>
+    <h2>The paper trail.</h2>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline__item">
+      <div class="timeline__dot"></div>
+      <div class="timeline__content">
+        <span class="timeline__date mono">2024 — 2027</span>
+        <h3>Bachelor of Computer Application</h3>
+        <p>Vinayaka College of IT &amp; Management, affiliated with Sardar Patel University — in progress.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="languages">
+    <h3>Languages</h3>
+    <div class="lang-bars">
+      <div class="lang-bar"><span>English</span><div class="bar"><div class="bar__fill" style="width:70%"></div></div></div>
+      <div class="lang-bar"><span>Hindi</span><div class="bar"><div class="bar__fill" style="width:95%"></div></div></div>
+      <div class="lang-bar"><span>Gujarati</span><div class="bar"><div class="bar__fill" style="width:100%"></div></div></div>
+      <div class="lang-bar"><span>Urdu</span><div class="bar"><div class="bar__fill" style="width:85%"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact" id="contact">
+  <div class="contact__inner">
+    <p class="eyebrow mono">05 · contact</p>
+    <h2>Let's build something.</h2>
+    <p class="contact__sub">
+      Open to internships, junior dev roles, and anything that lets me learn fast.
+      Drop a message, I reply quickly.
+    </p>
+
+    <div class="contact__grid">
+      <a class="contact__link" href="mailto:ayanshai414@gmail.com">
+        <span class="contact__icon">✉️</span>
+        <span>
+          <strong>Email</strong>
+          <small>ayanshai414@gmail.com</small>
+        </span>
+      </a>
+      <a class="contact__link" href="tel:+919558533117">
+        <span class="contact__icon">📱</span>
+        <span>
+          <strong>Phone</strong>
+          <small>+91 95585 33117</small>
+        </span>
+      </a>
+      <div class="contact__link contact__link--static">
+        <span class="contact__icon">📍</span>
+        <span>
+          <strong>Location</strong>
+          <small>Kapadvanj, Gujarat, India</small>
+        </span>
+      </div>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+      <div class="contact-form__row">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Your email" required>
+      </div>
+      <textarea name="message" placeholder="Say hello…" rows="4" required></textarea>
+      <button type="submit" class="btn btn--primary">Send message</button>
+      <p class="contact-form__status mono" id="formStatus"></p>
+    </form>
+  </div>
+
+  <footer class="footer">
+    <p>Designed &amp; built by Ayaan Shaikh · <span id="year"></span></p>
+  </footer>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
